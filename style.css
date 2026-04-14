@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff0f3;
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+}
+
+.btn-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.no-handler {
+    width: 100px; 
+    height: 50px;
+    position: relative;
+}
+
+button {
+    padding: 12px 35px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 50px;
+    border: none;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#yesBtn {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#noBtn {
+    background-color: #ffffff;
+    color: #ff4d6d;
+    position: absolute; 
+    top: 0;
+    left: 0;
+    white-space: nowrap;
+}
